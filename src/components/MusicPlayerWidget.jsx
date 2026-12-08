@@ -3,7 +3,8 @@ import { Button, Frame, ProgressBar, Window, WindowContent, WindowHeader } from 
 import { useAudioPreview } from '../contexts/AudioContext';
 
 const MusicPlayerWidget = () => {
-  const { currentArtist, trackInfo, progress, status, errorMessage, stopAudio } = useAudioPreview();
+  const { currentArtist, trackInfo, progress, volume, setVolume, status, errorMessage, stopAudio } =
+    useAudioPreview();
 
   if (status === 'idle') {
     return null;
@@ -48,6 +49,21 @@ const MusicPlayerWidget = () => {
             <ProgressWrap>
               <ProgressBar value={progress} />
             </ProgressWrap>
+
+            <VolumeRow>
+              <VolumeLabel htmlFor="player-volume">
+                Vol: {Math.round(volume * 100)}%
+              </VolumeLabel>
+              <VolumeSlider
+                id="player-volume"
+                type="range"
+                min="0"
+                max="1"
+                step="0.05"
+                value={volume}
+                onChange={(e) => setVolume(e.target.value)}
+              />
+            </VolumeRow>
 
             <Controls>
               <Button size="sm" onClick={stopAudio} fullWidth>
@@ -145,6 +161,23 @@ const GenreTag = styled.span`
 
 const ProgressWrap = styled.div`
   width: 100%;
+`;
+
+const VolumeRow = styled.div`
+  display: flex;
+  align-items: center;
+  gap: 8px;
+`;
+
+const VolumeLabel = styled.label`
+  font-size: 11px;
+  min-width: 52px;
+`;
+
+const VolumeSlider = styled.input`
+  flex: 1;
+  cursor: pointer;
+  accent-color: #000080;
 `;
 
 const Controls = styled.div`

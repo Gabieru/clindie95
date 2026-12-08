@@ -13,13 +13,15 @@ const EXPONENTES_ACTUALES = [
   'Dulce y Agraz',
   'Estoy Bien',
   'teodioteodio',
-  'chini.png',
+  'Chini.png',
   'Camara Chilena De la Destrucción',
   'Rena en el siglo 40',
   'Todos Mis Amigos Estan Tristes',
   'Fonosida',
   'Cóclea',
-  'Candelabro'
+  'Candelabro',
+  'Poder Fantasma',
+  'El Cómodo Silencio De Los Que Hablan Poco'
 ];
 
 const Boom2023 = () => {
@@ -65,9 +67,10 @@ const Boom2023 = () => {
             principales de Lollapalooza Chile y Fauna Primavera.
           </ListItem>
           <ListItem>
-            <strong>Internacionalización:</strong> Candelabro, Asia Menor, Hesse Kassel y Déjenme
-            Dormir giraron por México y Perú, despertando interés de prensa internacional que mira a
-            Chile como foco del rock alternativo en español.
+            <strong>Internacionalización:</strong> durante los años venideros, bandas como Hesse
+            Kassel, Candelabro, Niños del Cerro, entre otras, giraron por México y Latinoamérica,
+            despertando interés de prensa internacional que mira a Chile como foco del rock
+            alternativo en español.
           </ListItem>
         </List>
       </Section >
@@ -89,7 +92,7 @@ const Boom2023 = () => {
       </Section >
 
       <Section>
-        <SectionTitle>Exponentes actuales</SectionTitle>
+        <SectionTitle>Mis favoritos de la escena</SectionTitle>
         <Tags>
           {EXPONENTES_ACTUALES.map((artista) => {
             const isCurrent = currentArtist === artista;

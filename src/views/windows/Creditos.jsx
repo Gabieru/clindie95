@@ -18,13 +18,19 @@ const Creditos = () => {
           <strong>Docente:</strong> Matías Hermosilla
         </Line>
         <Line>
-          <strong>Carrera</strong> Licenciatura en ingeniería en ciencia de la computación
+          <strong>Carrera:</strong> Licenciatura en Ingeniería en Ciencia de la Computación
         </Line>
         <Spacer />
         <Line>
           <strong>Notas personales:</strong>
         </Line>
-        <Line>Agradecer al profesor por el gran curso que presento, a las bandas mencionadas en la aplicación por ser parte de gran parte de mi vida. A @gatochico en github por la base original del proyecto y a quien haya accedido a la página.</Line>
+        <Line>
+          Este proyecto se hizo investigando sobre música independiente por amor a la misma, ya que
+          ha sido un pilar fundamental en toda mi vida. Agradecer al profesor por el gran curso que
+          presentó, a las bandas mencionadas en la aplicación por acompañarme en gran parte de mi
+          camino, a @gatochico en GitHub por la base original del proyecto y a quien haya accedido a
+          la página. De corazón para el indie chileno.
+        </Line>
       </NotepadBox>
     </Container>
   );

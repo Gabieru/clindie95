@@ -18,19 +18,25 @@ const DISCOS = [
     album: 'Gepinto',
     artist: 'Gepe',
     year: '2005',
-    note: 'Cruce entre folclor, lo-fi y canción independiente bajo el catálogo de Quemasucabeza.'
+    note: 'Cruce entre folclor, lo-fi y uno pilares fundamentales de la canción independiente.'
+  },
+  {
+    album: 'Juventud Americana',
+    artist: 'Ases Falsos',
+    year: '2012',
+    note: 'Disco clave del indie chileno de inicios de década, con lírica cotidiana y guitarras heredadas del rock latino.'
   },
   {
     album: 'Enola Gay',
     artist: 'Asia Menor',
     year: '2023',
-    note: 'Uno de los discos detonantes de la Nueva Escena Chilena desde el sur (Temuco) hacia todo el país.'
+    note: 'Uno de los discos detonantes de la Nueva Escena Chilena desde Temuco hacia todo el mundo.'
   },
   {
     album: 'Ahora o nunca',
     artist: 'Candelabro',
     year: '2023',
-    note: 'Obra clave de la camada 2023 con arreglos de ensamble, épica generacional y espíritu comunitario.'
+    note: 'Obra clave de la camada 2023 con arreglos de ensamble, épica generacional y espíritu comunitario autoria del mesias Ávila.'
   },
   {
     album: 'La Brea',

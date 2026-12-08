@@ -12,7 +12,8 @@ const EXPONENTES_HISTORICOS = [
   'Astro',
   'Camila Moreno',
   'Ases Falsos',
-  'Tenemos Explosivos'
+  'Tenemos Explosivos',
+  'Fother Muckers'
 ];
 
 const OrigenesIndie = () => {
