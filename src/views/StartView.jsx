@@ -40,7 +40,7 @@ const StartView = () => {
                 <Row>
                   <Text>Nombre</Text>
                   <TextInput
-                    value="matias avila"
+                    value="matias hermosilla"
                     readOnly
                   />
                 </Row>
