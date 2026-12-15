@@ -27,6 +27,12 @@ const DISCOS = [
     note: 'Disco clave del indie chileno de inicios de década, con lírica cotidiana y guitarras heredadas del rock latino.'
   },
   {
+    album: 'Nonato Coo',
+    artist: 'Niños del cerro',
+    year: '2017',
+    note: 'Uno de los discos detonantes del neo indie chileno de los 2010, con lírica reflexiva y atmósferas envolventes.'
+  },
+  {
     album: 'Enola Gay',
     artist: 'Asia Menor',
     year: '2023',
